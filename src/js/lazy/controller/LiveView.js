@@ -41,6 +41,7 @@ Ext.define('Tualo.pugBrowser.lazy.controller.LiveView', {
             files = await fetch('./pugbrowser/files').then(res => res.json()).then(res => res.files);
 
 
+        if (Ext.isEmpty(view)) return;
         view.setLoading('Laden...');
 
         fs.mkdirSync('/templates', { recursive: true });
@@ -49,7 +50,8 @@ Ext.define('Tualo.pugBrowser.lazy.controller.LiveView', {
         });
 
         // me.selfTest();
-        me.getView().fireEvent('pugInitialized', view);
+        if (Ext.isEmpty(view)) return;
+        view.fireEvent('pugInitialized', view);
         view.setLoading(false);
         // me.onRefresh();
 
