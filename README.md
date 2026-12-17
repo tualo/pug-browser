@@ -1,5 +1,9 @@
 # pug-browser
 
+Die Live-Vorschau `Tualo.pugBrowser.LiveView` ist Teil des gemeinsamen
+Ext-JS-Builds. Der Komponentenalias `xtype: 'tualo_pugbrowser_liveview'` bleibt
+unverändert.
+
 ## Schrift Inter
 
 `src/Inter/inter.scss` definiert die `@font-face`-Regeln für Inter:

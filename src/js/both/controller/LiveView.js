@@ -1,8 +1,8 @@
-Ext.define('Tualo.pugBrowser.lazy.controller.LiveView', {
+Ext.define('Tualo.pugBrowser.controller.LiveView', {
     extend: 'Ext.app.ViewController',
     alias: 'controller.tualo_pugbrowser_liveview',
     mixins: [
-        'Tualo.pugBrowser.lazy.mixins.LiveViewFunctions'
+        'Tualo.pugBrowser.mixins.LiveViewFunctions'
     ],
     onBoxReady: function () {
         console.log('onBoxReady');

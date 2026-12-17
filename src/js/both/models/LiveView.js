@@ -1,4 +1,4 @@
-Ext.define('Tualo.pugBrowser.lazy.models.LiveView', {
+Ext.define('Tualo.pugBrowser.models.LiveView', {
     extend: 'Ext.app.ViewModel',
     alias: 'viewmodel.tualo_pugbrowser_liveview',
     data: {

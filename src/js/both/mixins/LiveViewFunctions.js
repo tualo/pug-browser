@@ -1,4 +1,4 @@
-Ext.define('Tualo.pugBrowser.lazy.mixins.LiveViewFunctions', {
+Ext.define('Tualo.pugBrowser.mixins.LiveViewFunctions', {
 
     initFunctions: function (toGlobal) {
         this.user_signatures = new Ext.util.MixedCollection();
